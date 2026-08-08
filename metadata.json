@@ -1,0 +1,6 @@
+{
+  "name": "Khám Phá Phần Cứng Máy Tính Lớp 3",
+  "description": "WebApp trò chơi tương tác học tập về phần cứng máy tính dành cho học sinh lớp 3",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
